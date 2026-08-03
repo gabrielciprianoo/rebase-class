@@ -7,7 +7,7 @@ export default function App() {
       <p>new feature 1 implemented here</p>
       <p>new feature 2 implemented here</p>
       <p>new feature 3 implemented here</p>
-      <p>new feature 5 implemented here</p>
+      <p>new feature 4 implemented here</p>
     </div>
   )
 }
