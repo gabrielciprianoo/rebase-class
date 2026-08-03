@@ -5,6 +5,7 @@ export default function App() {
     <div>
       <h1>This is a title</h1>
       <p>new feature1 implemented here</p>
+      <p>new feature2 implemented here</p>
     </div>
   )
 }
